@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profil Pribadi</title>
+  <style>
+    body { font-family: Georgia, "Times New Roman", serif; line-height: 1.5; color: #111; }
+    h1, h2 { margin: 16px 0 8px; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 22px; }
+    .wrap { max-width: 840px; margin: 24px auto; padding: 0 12px; }
+
+    /* area media dua kolom */
+    .media-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: start;
+      margin-top: 8px;
+    }
+    .media-item h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      text-align: center;
+    }
+    .photo {
+      width: 100%;
+      max-width: 320px;
+      height: 240px;
+      background: #ddd;
+      display: grid;
+      place-items: center;
+      color: #666;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    /* tabel keterampilan */
+    table { border-collapse: collapse; }
+    .skills { margin-top: 8px; }
+    .skills th, .skills td { padding: 4px 10px; }
+    .skills th { font-weight: 700; text-align: left; }
+
+    /* form kontak */
+    form label { display: inline-block; margin-top: 8px; }
+    input[type="text"], input[type="email"], textarea {
+      width: 280px; padding: 6px; border: 1px solid #999;
+    }
+    button { margin-top: 8px; padding: 6px 10px; }
+
+    /* link medsos */
+    .social a { margin-right: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Profil Pribadi</h1>
+
+    <!-- Bagian Foto & Video -->
+    <div class="media-grid">
+      <div class="media-item">
+        <h3>Foto Profil</h3>
+        <div class="photo">
+          <img src="poto.jpg" alt="Foto Profil">
+        </div>
+      </div>
+
+      <div class="media-item">
+        <h3>Video Perkenalan</h3>
+        <video width="320" height="240" controls>
+          <source src="vidio03.html.mp4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+    </div>
+
+    <!-- Tentang Saya -->
+    <h2>Tentang Saya</h2>
+    <p>Halo! Saya Frizanka Aryaguna dengan NIM 103032300135.</p>
+
+    <!-- Keterampilan -->
+    <h2>Keterampilan</h2>
+    <table class="skills">
+      <thead>
+        <tr>
+          <th>Keterampilan</th>
+          <th>Tingkat</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HTML/CSS</td>
+          <td>Mahir</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Menengah</td>
+        </tr>
+        <tr>
+          <td>Python</td>
+          <td>Pemula</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Hubungi Saya -->
+    <h2>Hubungi Saya</h2>
+    <form action="#" method="post">
+      <label for="nama">Nama:</label><br>
+      <input type="text" name="nama" id="nama"><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" name="email" id="email"><br>
+
+      <label for="pesan">Pesan:</label><br>
+      <textarea id="pesan" name="pesan" rows="5" cols="30"></textarea><br>
+
+      <button type="submit">Kirim Pesan</button>
+    </form>
+
+    <!-- Media Sosial -->
+    <h2>Media Sosial:</h2>
+    <p class="social">
+      <a href="https://www.linkedin.com/in/frizanka-aryaguna-179494292?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Zunnkuu" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://x.com/frizanka" target="_blank" rel="noopener">Twitter</a>
+    </p>
+  </div>
+</body>
+</html>
